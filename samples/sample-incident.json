@@ -1,0 +1,7 @@
+{
+  "incident_number": "INC001001",
+  "short_description": "VPN connection dropping for multiple users",
+  "description": "Several users report intermittent VPN disconnects since morning.",
+  "category": "Network",
+  "priority": "P2"
+}
